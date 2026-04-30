@@ -1,61 +1,88 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Al Asif Nimko</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Al Asif & Sons</title>
+
 <style>
 body{
-font-family:Arial;
-background:#fff8ef;
 margin:0;
+font-family:Arial, sans-serif;
+background:#fff7e6;
 text-align:center;
 }
+
 header{
-background:#ff7b00;
+background:linear-gradient(45deg,#ff6600,#ff9900);
 color:white;
 padding:25px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
 }
-h1{margin:0}
-p{margin:5px}
 
-.box{padding:20px}
+header h1{
+margin:0;
+font-size:32px;
+}
+
+header p{
+margin:8px 0 0;
+font-size:18px;
+}
+
+.container{
+padding:20px;
+}
 
 .card{
 background:white;
-margin:15px;
+margin:20px auto;
+max-width:350px;
 padding:20px;
-border-radius:15px;
-box-shadow:0 0 10px #ddd;
+border-radius:18px;
+box-shadow:0 5px 15px rgba(0,0,0,0.12);
 }
 
-img{
+.card img{
 width:100%;
-max-width:250px;
-border-radius:12px;
+border-radius:15px;
+}
+
+h2{
+color:#ff6600;
 }
 
 .price{
 font-size:28px;
-color:#ff7b00;
 font-weight:bold;
+color:green;
 margin:10px 0;
+}
+
+.note{
+background:#fff0cc;
+padding:12px;
+border-radius:10px;
+margin-top:15px;
+font-size:16px;
 }
 
 .btn{
 display:inline-block;
+margin-top:15px;
+padding:12px 22px;
 background:green;
 color:white;
-padding:12px 22px;
 text-decoration:none;
-border-radius:8px;
-margin-top:10px;
+border-radius:10px;
+font-size:18px;
 }
 
 footer{
 background:#222;
 color:white;
 padding:15px;
-margin-top:20px;
+margin-top:30px;
 }
 </style>
 </head>
@@ -64,43 +91,43 @@ margin-top:20px;
 
 <header>
 <h1>Al Asif & Sons</h1>
-<p>Nimko Plus Food</p>
+<p>Nimko & Slush Special Offer</p>
 </header>
 
-<div class="box">
+<div class="container">
 
 <div class="card">
-<h2>Special Nimko Mix</h2>
 <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d">
-<div class="price">Rs 100</div>
-<a class="btn" href="https://wa.me/923069652305">Order Now</a>
-</div>
-
-<div class="card">
-<h2>Fresh Slush</h2>
-<img src="https://images.unsplash.com/photo-1579954115563-e72bf1381629">
+<h2>Nimko</h2>
 <div class="price">Rs 50</div>
-<a class="btn" href="https://wa.me/923069652305">Buy Slush</a>
+<a href="https://wa.me/923069652305" class="btn">Order Now</a>
 </div>
 
 <div class="card">
-<h2>Biscuits Pack</h2>
-<img src="https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e">
-<div class="price">Rs 60</div>
-<a class="btn" href="https://wa.me/923069652305">Order</a>
+<img src="https://images.unsplash.com/photo-1579954115563-e72bf1381629">
+<h2>Slush</h2>
+<div class="price">Rs 50</div>
+<a href="https://wa.me/923069652305" class="btn">Buy Slush</a>
 </div>
 
 <div class="card">
-<h2>Cold Drinks</h2>
-<img src="https://images.unsplash.com/photo-1629203432180-71e9b7f4d0df">
-<div class="price">Rs 80</div>
-<a class="btn" href="https://wa.me/923069652305">Buy Now</a>
+<h2>Dozen Offer</h2>
+<div class="price">Rs 480</div>
+<p>40 × 12 = 480</p>
+
+<div class="note">
+✔ 12 se kam delivery nahi hogi<br>
+✔ Texla mein delivery FREE hai<br>
+✔ Sirf Texla ke liye
+</div>
+
+<a href="https://wa.me/923069652305" class="btn">Book Dozen</a>
 </div>
 
 </div>
 
 <footer>
-Call / WhatsApp: 03069652305
+WhatsApp: 03335454311
 </footer>
 
 </body>
